@@ -1,0 +1,236 @@
+export default function NVComputerWebsite() {
+  const products = [
+    {
+      name: "Card WiFi Laptop",
+      desc: "Nâng cấp WiFi tốc độ cao cho laptop",
+      price: "Liên hệ",
+    },
+    {
+      name: "SSD NVMe",
+      desc: "SSD tốc độ cao cho PC và Laptop",
+      price: "Liên hệ",
+    },
+    {
+      name: "Capture Card",
+      desc: "Hỗ trợ livestream và ghi hình Full HD",
+      price: "Liên hệ",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-gray-100 text-gray-800">
+      {/* Header */}
+      <header className="bg-black text-white shadow-lg">
+        <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+          <div>
+            <h1 className="text-3xl font-bold tracking-wide">
+              NV COMPUTER
+            </h1>
+            <p className="text-sm text-gray-300 mt-1">
+              Linh kiện máy tính • Laptop • Phụ kiện công nghệ
+            </p>
+          </div>
+
+          <div className="hidden md:flex gap-6 text-sm">
+            <a href="#gioithieu" className="hover:text-blue-400">
+              Giới thiệu
+            </a>
+            <a href="#sanpham" className="hover:text-blue-400">
+              Sản phẩm
+            </a>
+            <a href="#driver" className="hover:text-blue-400">
+              Driver
+            </a>
+            <a href="#lienhe" className="hover:text-blue-400">
+              Liên hệ
+            </a>
+          </div>
+        </div>
+      </header>
+
+      {/* Hero */}
+      <section className="bg-gradient-to-r from-black to-gray-800 text-white">
+        <div className="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 className="text-5xl font-bold leading-tight">
+              NV COMPUTER
+            </h2>
+            <p className="mt-5 text-lg text-gray-300 leading-relaxed">
+              Chuyên linh kiện máy tính, card WiFi, SSD, phụ kiện laptop,
+              thiết bị livestream và hỗ trợ kỹ thuật.
+            </p>
+
+            <div className="mt-8 flex gap-4 flex-wrap">
+              <a
+                href="#sanpham"
+                className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-2xl font-semibold shadow-lg"
+              >
+                Xem sản phẩm
+              </a>
+
+              <a
+                href="https://shopee.vn"
+                target="_blank"
+                className="bg-white text-black hover:bg-gray-200 px-6 py-3 rounded-2xl font-semibold shadow-lg"
+              >
+                Shopee
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
+              <h3 className="text-2xl font-bold mb-4">Dịch vụ nổi bật</h3>
+
+              <ul className="space-y-3 text-gray-200">
+                <li>✔ Cài Windows & phần mềm</li>
+                <li>✔ Nâng cấp SSD / RAM</li>
+                <li>✔ Sửa lỗi laptop</li>
+                <li>✔ Hỗ trợ driver</li>
+                <li>✔ Tư vấn linh kiện</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section id="gioithieu" className="max-w-6xl mx-auto px-6 py-16">
+        <div className="bg-white rounded-3xl shadow-xl p-10">
+          <h2 className="text-3xl font-bold mb-6">Giới thiệu</h2>
+
+          <p className="text-lg leading-relaxed text-gray-600">
+            NV COMPUTER chuyên cung cấp linh kiện máy tính, laptop,
+            card WiFi, SSD, capture card và các thiết bị công nghệ.
+            Hỗ trợ kỹ thuật nhanh chóng, tư vấn tận tình và bảo hành uy tín.
+          </p>
+        </div>
+      </section>
+
+      {/* Products */}
+      <section id="sanpham" className="max-w-6xl mx-auto px-6 py-16">
+        <div className="flex items-center justify-between mb-8">
+          <h2 className="text-3xl font-bold">Sản phẩm nổi bật</h2>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          {products.map((item, index) => (
+            <div
+              key={index}
+              className="bg-white rounded-3xl shadow-lg overflow-hidden hover:scale-105 transition"
+            >
+              <div className="h-52 bg-gray-200 flex items-center justify-center text-gray-500 text-lg">
+                Hình ảnh sản phẩm
+              </div>
+
+              <div className="p-6">
+                <h3 className="text-xl font-bold">{item.name}</h3>
+
+                <p className="text-gray-600 mt-3">{item.desc}</p>
+
+                <div className="mt-5 flex items-center justify-between">
+                  <span className="font-bold text-blue-600">
+                    {item.price}
+                  </span>
+
+                  <button className="bg-black text-white px-4 py-2 rounded-xl hover:bg-gray-800">
+                    Xem thêm
+                  </button>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Driver */}
+      <section id="driver" className="bg-white py-16">
+        <div className="max-w-6xl mx-auto px-6">
+          <h2 className="text-3xl font-bold mb-8">Driver & Hỗ trợ</h2>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-gray-100 rounded-3xl p-8 shadow-md">
+              <h3 className="text-2xl font-bold mb-4">
+                Tải Driver
+              </h3>
+
+              <p className="text-gray-600 leading-relaxed">
+                Cập nhật link tải driver card WiFi, Bluetooth,
+                webcam và các thiết bị khác.
+              </p>
+
+              <button className="mt-6 bg-blue-600 text-white px-5 py-3 rounded-2xl hover:bg-blue-700">
+                Tải ngay
+              </button>
+            </div>
+
+            <div className="bg-gray-100 rounded-3xl p-8 shadow-md">
+              <h3 className="text-2xl font-bold mb-4">
+                Bảo hành
+              </h3>
+
+              <p className="text-gray-600 leading-relaxed">
+                Hỗ trợ kiểm tra bảo hành và tư vấn kỹ thuật nhanh chóng.
+              </p>
+
+              <button className="mt-6 bg-black text-white px-5 py-3 rounded-2xl hover:bg-gray-800">
+                Liên hệ hỗ trợ
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="lienhe" className="max-w-6xl mx-auto px-6 py-16">
+        <div className="bg-black text-white rounded-3xl p-10 shadow-2xl">
+          <h2 className="text-3xl font-bold mb-6">Liên hệ</h2>
+
+          <div className="grid md:grid-cols-2 gap-10">
+            <div className="space-y-4 text-gray-300">
+              <p>📍 Địa chỉ: ................................</p>
+              <p>📞 Hotline: ................................</p>
+              <p>📧 Email: ................................</p>
+              <p>🛒 Shopee: NV COMPUTER</p>
+            </div>
+
+            <div className="bg-white/10 rounded-2xl p-6 border border-white/20">
+              <h3 className="text-xl font-bold mb-4">
+                Gửi tin nhắn
+              </h3>
+
+              <div className="space-y-4">
+                <input
+                  type="text"
+                  placeholder="Họ tên"
+                  className="w-full p-3 rounded-xl bg-white text-black outline-none"
+                />
+
+                <input
+                  type="text"
+                  placeholder="Số điện thoại"
+                  className="w-full p-3 rounded-xl bg-white text-black outline-none"
+                />
+
+                <textarea
+                  placeholder="Nội dung"
+                  rows="4"
+                  className="w-full p-3 rounded-xl bg-white text-black outline-none"
+                ></textarea>
+
+                <button className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-2xl font-semibold">
+                  Gửi liên hệ
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-gray-400 py-6 text-center text-sm">
+        © 2026 NV COMPUTER - All Rights Reserved.
+      </footer>
+    </div>
+  );
+}
